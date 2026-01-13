@@ -1,0 +1,75 @@
+site_name: Johdanto ohjelmointiin
+
+theme:
+  name: material
+  features:
+    - navigation.indexes
+    - navigation.expand
+    - toc.integrate
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      highlight: friendly
+
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      highlight: monokai
+
+markdown_extensions:
+  - pymdownx.highlight:
+      linenums: true
+  - pymdownx.superfences
+  - admonition
+  - toc:
+      permalink: true
+
+nav:
+  - Etusivu: index.md
+  - Kurssin rakenne: kurssin-rakenne.md
+
+  - 1. Johdanto:
+      - 01-johdanto/index.md
+      - Mitä ohjelmointi on?: 01-johdanto/mitä-ohjelmointi-on.md
+      - Esimerkkejä: 01-johdanto/esimerkit.md
+
+  - 2. Ohjelmoinnin perusteet:
+      - 02-perusteet/index.md
+      - 2.1 Syntaksi: 02-perusteet/syntaksi.md
+      - 2.2 Muuttujat: 02-perusteet/muuttujat.md
+      - 2.3 Syöte ja tuloste: 02-perusteet/syote-ja-tuloste.md
+      - 2.4 Harjoitukset: 02-perusteet/harjoitukset.md
+
+  - 3. Ehdot:
+      - 03-ehdot/index.md
+      - if / else: 03-ehdot/if-else.md
+
+  - 4. Silmukat:
+      - 04-silmukat/index.md
+      - for-silmukka: 04-silmukat/for.md
+      - while-silmukka: 04-silmukat/while.md
+
+  - 5. Tietorakenteet:
+      - 05-tietorakenteet/index.md
+      - Listat: 05-tietorakenteet/listat.md
+      - Sanakirjat: 05-tietorakenteet/sanakirjat.md
+
+  - 6. Funktiot:
+      - 06-funktiot/index.md
+      - Funktiot: 06-funktiot/funktiot.md
+      - Parametrit: 06-funktiot/parametrit.md
+
+  - 7. Tiedostojen käsittely:
+      - 07-tiedostot/index.md
+      - Tiedostojen käsittely: 07-tiedostot/tiedostojen-kasittely.md
+
+  - 8. Virheet ja debuggaus:
+      - 08-virheet-debuggaus/index.md
+      - try/except: 08-virheet-debuggaus/try-except.md
+      - Tavalliset virheet: 08-virheet-debuggaus/yleisimmat-virheet.md
+
+  - Lisämateriaali:
+      - Harjoitukset: lisamateriaali/harjoitukset.md
+      - Ohje opettajalle: lisamateriaali/ohje-opettajalle.md
